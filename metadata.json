@@ -1,0 +1,8 @@
+{
+  "name": "chatbox - ngoc anh AI",
+  "description": "A cute, animated, and friendly chat application featuring real-time messaging, video calling UI, and file sharing previews.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
